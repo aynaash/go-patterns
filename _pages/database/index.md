@@ -14,4 +14,7 @@ These patterns help you group database work into **atomic, consistent steps**.
 ## 1. [Unit of Work (Transaction Manager)]({{ site.baseurl }}/database/unit-of-work)
 Groups related reads and writes into a single transactional unit.
 
+## 2. [Transactional Outbox]({{ site.baseurl }}/database/outbox)
+Changes state and publishes an event atomically, without two-phase commit.
+
 ![Database Patterns]({{ site.baseurl }}/assets/images/database_patterns_01.png)
