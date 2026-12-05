@@ -18,6 +18,10 @@ collections:
 include:
   - _pages
 
+# Runnable Go examples live next to the docs but are not part of the site.
+exclude:
+  - examples
+
 just_the_docs:
   collections:
     _pages:
